@@ -57,9 +57,9 @@ function onChange(id: string) {
 }
 async function search(query = '') {
   const current = ++requestId
+  members.value = []
+  total.value = 0
   if (!props.departmentId) {
-    members.value = []
-    total.value = 0
     loading.value = false
     return
   }
